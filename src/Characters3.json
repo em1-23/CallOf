@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Hero",
+    "Name": "Captain John Price",
+    "Story": "An international fugitive declared rogue. He fights through the ruins of Europe to hunt Makarov.",
+    "Age": "Late 40s",
+    "IMG":"src/IMGS/C.Price.jpg"
+  },
+  {
+    "Type": "Hero",
+    "Name": "John 'Soap' MacTavish",
+    "Story": "Fugitive operative starting the game severely wounded. He recovers to fight Makarov's cell in Africa and Europe.",
+    "Age": "33",
+    "IMG":"src/IMGS/Soup.jpg"
+  },
+  {
+    "Type": "Assistant",
+    "Name": "Yuri",
+    "Story": "An ex-Spetsnaz soldier with a deeply personal grudge against Makarov. He assists Price and Soap in their rogue operations",
+    "Age": "30",
+    "IMG":"src/IMGS/Yuri.jpg"
+  },
+  {
+    "Type": "Assistant",
+    "Name": "Nikolai",
+    "Story": "The ultimate loyal informant and helicopter pilot who provides safe houses, heavy weapons, and crucial intelligence to Price and Soap throughout their entire journey.",
+    "Age": "40s",
+    "IMG":"src/IMGS/Nikola.jpg"
+  },
+  {
+    "Type": "Devil",
+    "Name": "Vladimir Makarov",
+    "Story": "The mastermind who plunges Europe into chemical warfare and attempts to kidnap the Russian president.",
+    "Age": "41",
+    "IMG":"src/IMGS/Makarov.jpg"
+  }
+]

@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Hero",
+    "Name": "Captain John Price",
+    "Story": "Rescued from a Russian Gulag by Task Force 141.",
+    "Age": "Mid 40s",
+    "IMG":"src/IMGS/C.Price.jpg"
+  },
+  {
+    "Type": "Hero",
+    "Name": "John 'Soap' MacTavish",
+    "Story": "Promoted to Captain and field commander of Task Force 141.",
+    "Age": "31",
+    "IMG":"src/IMGS/Soup.jpg"
+  },
+  {
+    "Type": "Assistant",
+    "Name": "Simon 'Ghost' Riley",
+    "Story": "The enigmatic, skull-masked interrogator and chief operative of Task Force 141.",
+    "Age": "Under 30",
+    "IMG":"src/IMGS/Ghost.jpg"
+  },
+  {
+    "Type": "Devil",
+    "Name": "Vladimir Makarov",
+    "Story": "Zakhaev's ruthless protégé who escalates terrorism to a global scale.",
+    "Age": "39",
+    "IMG":"src/IMGS/Makarov.jpg"
+  },
+  {
+    "Type": "Devil",
+    "Name": "General Shepherd",
+    "Story": "The supreme commander of US forces and Task Force 141.",
+    "Age": "50s",
+    "IMG":"src/IMGS/Shepherd.jpg"
+  }
+]

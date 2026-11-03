@@ -1,0 +1,278 @@
+@font-face {
+  font-family: Rovelink;
+  src: url(Fonts/Rovelink.otf);
+}
+@font-face {
+  font-family: 'cairo black';
+  src: url(Fonts/Cairo\ Black.ttf);
+}
+html{
+  background-color: black;
+  color: white;
+  text-align: center;
+  font-family: 'cairo black';
+  font-size: 15px;
+  overflow-y: auto;
+  scroll-behavior: smooth;
+}
+html::-webkit-scrollbar{
+  display: none;
+}
+.SectionOne , .SectionTwo{
+  margin: 10% 0%;
+  margin-bottom: 15%;
+}
+.SectionOne{
+  margin-top: 15%;
+}
+.SpecialName{
+  font-size: 40px;
+  position: relative;
+  font-family: Rovelink;
+  margin: 4% 0%;
+}
+.SpecialName::before{
+  font-size: 80px;
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  translate: -50% -50%;
+  width: 100%;
+  z-index: -1;
+  color: black;
+  --Shadow-Box:#ffffff;
+  text-shadow:
+    1px 1px 1px var(--Shadow-Box),
+    1px -1px 1px var(--Shadow-Box),
+    -1px -1px 1px var(--Shadow-Box),
+    -1px 1px 1px var(--Shadow-Box)
+  ;
+}
+.SpecialName.Modern::before{
+  content: "Modern Warfare";
+
+}
+.SpecialName.Modern1::before{
+  content: "Modern Warfare I";
+  --Shadow-Box:#a41212;
+}
+.SpecialName.NOX{
+  font-size: 30px;
+}
+.SpecialName.NOX::before{
+  content: "NOX";
+  font-size: 60px;
+}
+.SectionOne p{
+  font-size: 17px;
+}
+.HoverMe{
+  color: #4a89c0;
+  font-style: italic;
+}
+h4.SpecialName{
+  font-size: 20px;
+  margin-top: 50px;
+  margin-bottom: 5px;
+}
+.SpecialName.Modern2 ,.SpecialName.Modern3{
+  margin-top: 15%;
+}
+.SpecialName.Modern2::before{
+  --Shadow-Box:#1680c7;
+  content: "ModernWarFare II";
+}
+.SpecialName.Modern3::before{
+  --Shadow-Box:#8017ad;
+  content: "ModernWarFare III";
+}
+p.Lists{
+  display: flex;
+  margin: 1% auto;
+  padding: 1% .5%;
+  width: 80%;
+  justify-content: space-between;
+  list-style: none;
+  gap: 10px;
+}
+.List{
+  margin: 0% 1%;
+  border-radius: 5px;
+  height: 125px;
+  width: 125px;
+  box-shadow: 1px 1px 10px .5px #3b3b3b;
+}
+.List .IMG{
+  width: 100%;
+  height: 100%;
+  border-radius: 5px;
+  object-fit: cover;
+  object-position: top;
+}
+.Paragraph{
+  visibility: hidden;
+  width: 200px;
+  height: auto;
+  background-color: #ffffff;
+  backdrop-filter: blur(15px);
+  border-radius: 5px;
+  font-size: 13px;
+  text-align: left;
+  padding: 20% 10%;
+  line-height: 5px;
+  padding-top: 15%;
+  z-index: 999;
+  transition: all .2s ease-in;
+  color: black;
+}
+.List .IMG:hover ~ .Paragraph ,.Paragraph:hover{
+  visibility: visible;
+} 
+.List p li{
+  line-height:12px ;
+}
+.Footer{
+  padding: 2% 5%;
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 15%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.Footer h1.SpecialName.NOX{
+  flex: 1 0 200px;
+}
+.Footer h1.SpecialName.NOX::before{
+  --Shadow-Box:#d71414;
+}
+.Footer ul {
+  list-style: none;
+  flex: .5 0 100px;
+  text-align: center;
+  margin: 0% 1%;
+}
+.Footer ul li{
+  padding: .5% 2%;
+  transition: all .2s ease;
+  width: 150px;
+  border-radius: 5px;
+  font-size: 11px;
+}
+.Footer ul li:hover{
+  background-color: #1680c7;
+  scale: 1.03;
+  translate: 0 -2px;
+}
+.Footer ul li a{
+  color:white;
+  text-decoration: none;
+}
+.Button{
+  padding: 3px 13px;
+  padding-top: 10px;
+  border-radius: 50%;
+  border: none;
+  background: #1680c7;
+  color: white;
+  font-weight: 1000;
+  font-size: 20px;
+  transition: all .2s ease;
+  position: fixed;
+  bottom: 3%;
+  right: 5%;
+}
+.Button:hover{
+  background: #0589e0;
+}
+.Buttons{
+  padding: 4px 25px;
+  margin: 1% 0%;
+  --background:#a41212;
+  border: 2px solid var(--background);
+  border-radius: 5px;
+  background-color: black;
+  color: white;
+  font-family: 'cairo black';
+  transition: all .2s ease;
+  cursor: pointer;
+}
+.Buttons.SectionThere{
+  --background:#0589e0;
+}
+.Buttons.SrctionFour{
+  --background:#8017ad;
+}
+.Buttons:hover{
+  background-color: var(--background);
+}
+.ModernWarFare.II .IMG{
+  margin: 0%;
+  height: 690px;
+  object-fit: cover;
+  object-position: bottom;
+  width: 100%;
+  position: absolute;
+  top: 48%;
+  left: 50%;
+  translate: -50% -50%;
+  z-index: -2;
+}
+.ModernWarFare.II .SpecialName.Modern2 ,.ModernWarFare.II .SpecialName.Modern1 ,.ModernWarFare.II .SpecialName.Modern3{
+  margin-top: 44%;
+}
+.MissionsSection{
+  display: flex;
+  justify-content: center;
+  gap: 1em;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 95%;
+  margin: 1% auto;
+  border-radius: 5px;
+  padding: 1% 0%;
+}
+.Missions{
+  position: relative;
+  height: 250px;
+  padding: 1% 1%;
+  border-radius: 5px;
+  background-color: #3b3b3b;
+  color: white;
+  width: 250px;
+  display: grid;
+  grid-template-rows: 40px 1fr 15px 60px;
+}
+.MissionName{
+  font-style: italic;
+  color: #7605e0;
+  font-family: 'Rovelink';
+  text-shadow: 
+    1px 1px 1px #000a20
+  ;
+  font-size: 25px;
+}
+.MissionDiscription{
+  line-height: 15px;
+}
+.Buttons.Video{
+  font-size: 11px;
+  padding: 2px 0;
+  width: 100%;
+  margin: 10% 0%;
+  background-color: transparent;
+}
+.Buttons.Video:hover{
+  background-color: #a41212;
+}
+.Buttons.Video a{
+  text-decoration: none;
+  color: white;
+}
+.MissionMainCharacter{
+  color: #4a89c0;
+}
+.Buttons *{
+  text-decoration: none;
+  color: white;
+}

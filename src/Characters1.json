@@ -1,0 +1,37 @@
+[
+  {
+    "Type": "Hero",
+    "Name": "Captain John Price",
+    "Story": "The leader of the SAS unit.",
+    "Age": "Low 40s",
+    "IMG":"src/IMGS/C.Price.jpg"
+  },
+  {
+    "Type": "Hero",
+    "Name": "John 'Soap' MacTavish",
+    "Story": "A newly recruited sergeant in the British SAS..",
+    "Age": "26",
+    "IMG":"src/IMGS/Soup.jpg"
+  },
+  {
+    "Type": "Assistant",
+    "Name": "Gaz",
+    "Story": "Price's loyal right-hand man and senior SAS operative.",
+    "Age": "30s",
+    "IMG":"src/IMGS/GAZ.jpg"
+  },
+  {
+    "Type": "Devil",
+    "Name": "Imran Zakhaev",
+    "Story": "The radical leader of the Russian Ultra-nationalists who lost his arm in a past assassination attempt by Price.",
+    "Age": "60s",
+    "IMG":"src/IMGS/Imran_Zakheav.jpg"
+  },
+  {
+    "Type": "Devil",
+    "Name": "Khaled Al-Asad", 
+    "Story": "A ruthless Middle Eastern military commander allied with Zakhaev.",
+    "Age": "40s",
+    "IMG":"src/IMGS/Khaled_Al_Asad.jpg"
+  }
+]

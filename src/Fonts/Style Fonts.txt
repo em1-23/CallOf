@@ -1,0 +1,16 @@
+@font-face {
+    font-family: Avengers;
+    src: url(Fonts/Avengers.otf) format(OpenType);
+}
+@font-face {
+    font-family: CyberBank;
+    src: url(Fonts/CyberBank.otf) format(OpenType);
+}
+@font-face {
+    font-family: Rovelink;
+    src: url(Fonts/Rovelink.otf) format(OpenType);
+}
+@font-face {
+    font-family: Cairo-Black;
+    src: url(Fonts/Cairo-Black.ttf) format(TrueType);
+}

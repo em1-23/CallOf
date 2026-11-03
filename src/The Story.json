@@ -1,0 +1,115 @@
+{
+    "ModernWarfareTrilogy": [
+        {
+            "id": 1,
+            "Name": "Call of Duty: Modern Warfare 4 (2007)",
+            "Story": "The story kicks off with an alliance between the Russian Ultra-nationalist Imran Zakhaev and a Middle Eastern military commander named Khaled Al-Asad. Al-Asad stages a coup and executes his country's president on live television. US forces move in to strike Al-Asad, while the British SAS, led by Captain Price and the new recruit Soap, investigate the Russian connection. The game ends in a dramatic showdown on a bridge, where Soap kills Zakhaev.",
+            "Characters": [
+                {
+                    "Type": "Hero",
+                    "Name": "Captain John Price",
+                    "Story": "The leader of the SAS unit, a brilliant and stern commander who guides Soap and uncovers the global network of ultra-nationalists. He has a historic vendetta against Zakhaev.",
+                    "Age": "Low 40s"
+                },
+                {
+                    "Type": "Hero",
+                    "Name": "John 'Soap' MacTavish",
+                    "Story": "A newly recruited sergeant in the British SAS. He undergoes rigorous training and proves his elite skills in the field, ultimately delivering the killing blow to Imran Zakhaev on the bridge.",
+                    "Age": "26"
+                },
+                {
+                    "Type": "Assistant",
+                    "Name": "Gaz",
+                    "Story": "Price's loyal right-hand man and senior SAS operative. He provides crucial tactical support and humor throughout the campaign before being tragically executed by Zakhaev.",
+                    "Age": "30s"
+                },
+                {
+                    "Type": "Devil",
+                    "Name": "Imran Zakhaev",
+                    "Story": "The radical leader of the Russian Ultra-nationalists who lost his arm in a past assassination attempt by Price. He seeks to restore Soviet power and launches nuclear missiles to deter Western intervention.",
+                    "Age": "60s"
+                },
+                {
+                    "Type": "Devil",
+                    "Name": "Khaled Al-Asad", 
+                    "Story": "A ruthless Middle Eastern military commander allied with Zakhaev. He instigates a bloody coup d'état in his country and detonates a nuclear device, killing thousands of US Marines.",
+                    "Age": "40s"
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "Name": "Call of Duty: Modern Warfare 2 (2009)",
+            "Story": "Vladimir Makarov takes control of the Ultra-nationalists. He orchestrates a massacre at a Moscow airport and frames the CIA. This event triggers a massive Russian invasion of the United States. To counter the threat, an elite unit named Task Force 141 is formed, led by Price, Soap, and the mysterious operative Ghost. In the game's ultimate twist, American General Shepherd betrays Task Force 141 and kills Ghost to steal the credit for ending the war. The game ends with a fierce hunt where Soap and Price kill Shepherd.",
+            "Characters": [
+                {
+                    "Type": "Hero",
+                    "Name": "Captain John Price",
+                    "Story": "Rescued from a Russian Gulag by Task Force 141, he resumes his role as a legendary commander. He takes radical measures, like launching an EMP, to halt the war, and seeks vengeance for the betrayal of his unit.",
+                    "Age": "Mid 40s"
+                },
+                {
+                    "Type": "Hero",
+                    "Name": "John 'Soap' MacTavish",
+                    "Story": "Promoted to Captain and field commander of Task Force 141. He leads operations globally from Rio de Janeiro to Siberia, and survives being stabbed in the chest to kill General Shepherd.",
+                    "Age": "31"
+                },
+                {
+                    "Type": "Assistant",
+                    "Name": "Simon 'Ghost' Riley",
+                    "Story": "The enigmatic, skull-masked interrogator and chief operative of Task Force 141. Fiercely loyal and highly lethal, his sudden betrayal and execution by Shepherd broke the hearts of millions.",
+                    "Age": "Under 30"
+                },
+                {
+                    "Type": "Devil",
+                    "Name": "Vladimir Makarov",
+                    "Story": "Zakhaev's ruthless protégé who escalates terrorism to a global scale. By staging the 'No Russian' airport massacre, he successfully manipulates Russia and the United States into a massive world war.",
+                    "Age": "39"
+                },
+                {
+                    "Type": "Devil",
+                    "Name": "General Shepherd",
+                    "Story": "The supreme commander of US forces and Task Force 141. Driven by the loss of his 30,000 Marines in the first game, he orchestrates a global war to paint himself as a war hero, eliminating anyone in his way.",
+                    "Age": "50s"
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "Name": "Call of Duty: Modern Warfare 3 (2011)",
+            "Story": "With World War III raging globally because of Makarov, an injured Soap and Captain Price hunt him down across the world with the help of new allies like Yuri. During an ambush in Prague, Soap is mortally wounded and dies, leaving Price fueled by pure vengeance. In the final showdown, Price tracks Makarov to a hotel in Dubai, successfully hanging him and ending the nightmare once and for all.",
+            "Characters": [
+                {
+                    "Type": "Hero",
+                    "Name": "Captain John Price",
+                    "Story": "An international fugitive declared rogue. He fights through the ruins of Europe to hunt Makarov. Fueled by grief after Soap's death, he dons a Juggernaut suit and brutally executes Makarov in Dubai.",
+                    "Age": "Late 40s"
+                },
+                {
+                    "Type": "Hero",
+                    "Name": "John 'Soap' MacTavish",
+                    "Story": "Fugitive operative starting the game severely wounded. He recovers to fight Makarov's cell in Africa and Europe. He is caught in an explosive trap in Prague and dies due to massive blood loss.",
+                    "Age": "33"
+                },
+                {
+                    "Type": "Assistant",
+                    "Name": "Yuri",
+                    "Story": "An ex-Spetsnaz soldier with a deeply personal grudge against Makarov. He assists Price and Soap in their rogue operations, later revealed to have been Makarov's former close associate who turned against his madness.",
+                    "Age": "30"
+                },
+                {
+                    "Type": "Assistant",
+                    "Name": "Nikolai",
+                    "Story": "The ultimate loyal informant and helicopter pilot who provides safe houses, heavy weapons, and crucial intelligence to Price and Soap throughout their entire journey.",
+                    "Age": "40s"
+                },
+                {
+                    "Type": "Devil",
+                    "Name": "Vladimir Makarov",
+                    "Story": "The mastermind who plunges Europe into chemical warfare and attempts to kidnap the Russian president. His reign of terror ends when Price hangs him with a steel cable from a glass roof.",
+                    "Age": "41"
+                }
+            ]
+        }
+    ]
+}
