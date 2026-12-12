@@ -1,38 +1,24 @@
-# <p align="center">🔮 𝕹𝕺𝖃'𝖘 𝕲𝖄𝕸</p>
+# CallOf
 
----
+A character gallery for Call of Duty: cards built from data files, with the game's own artwork and custom fonts.
 
-### 🚀 About The Project
-**NOX's GYM** is a comprehensive Full-Stack web platform designed for commercial gyms and fitness centers. It provides gym members with elite workout programs (like Arnold Split and PPL) while integrating interactive 3D exercise angles. 
+## What it does
 
-The platform features a dedicated functional system that allows users to request custom workout plans by submitting their name, notes, and specific fitness goals, which are safely stored in the backend database.
+- Reads characters from `src/Characters1.json`, `Characters2.json` and `Characters3.json`.
+- Renders each one as a card with its portrait, and opens a detail view.
+- Uses custom display fonts and image assets kept in `src/Fonts` and `src/IMGS`.
 
-### 🛠️ Tech Stack
-* **Frontend:** React.js (Vite Edition) + Tailwind CSS (Sleek Dark Mode UI)
-* **Backend:** Python (FastAPI / Flask)
-* **Database:** SQLite3 (SQL)
+## Stack
 
----
+React and Vite. All content is static data in the repo; there is no backend.
 
-### ✨ Core Features & Architecture
+## Run it locally
 
-#### 1. Custom Plan Requests & User Feedback
-* **User Onboarding:** Forms to collect member names, fitness levels, and specific goals.
-* **Feedback System:** Users can submit custom notes or requests for tailored training routines.
-* **Dynamic Training Cards:** Displays active custom plans (e.g., "Plan A: Hypertrophy", "Plan B: Strength") linked directly to the user's profile.
+```bash
+npm install
+npm run dev
+```
 
-#### 2. The Workout Atlas
-* **Pro Routines:** Built-in Arnold Split and Push-Pull-Legs (PPL) structures.
-* **Biomechanical Precision:** Visual guides showing execution forms and ideal isolation angles.
+## Notes
 
-#### 3. Database Schema (SQLite3)
-* **`users` Table:** Stores member profiles, names, and authentication data.
-* **`plan_requests` Table:** Tracks user feedback, notes, and requested workout plans.
-* **`exercises` Table:** Holds data for exercise variations, angles, and media links.
-
----
-
-### 📂 Project Structure
-* `/frontend` - React.js source code, components, and Tailwind styles.
-* `/backend` - Python server scripts, API routes, and database models.
-* `/database` - SQLite3 `.db` file and migration scripts.
+A fan project. The character data and artwork belong to their owners.
