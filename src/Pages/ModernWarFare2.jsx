@@ -1,11 +1,12 @@
 import React from 'react'
+import { imgUrl } from '../imgs.js'
 import Missions from './SectionPages/Missions.jsx'
 import { MissionsJsII } from './SectionPages/MissionsJsII.js'
 
 function ModernWarFare2() {
   return (
     <div className='ModernWarFare II'>
-      <img src="src/IMGS/photo.png" alt="Modern WarFare 2" className='IMG'/>
+      <img src={imgUrl('src/IMGS/photo.png')} alt="Modern WarFare 2" className='IMG'/>
       <h1 className="SpecialName Modern2">CallOfDuty</h1>
       <h2>Story Of Game</h2>
       <div className="Story">
