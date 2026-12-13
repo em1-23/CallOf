@@ -107,6 +107,12 @@ p.Lists{
     width: 100%;
     box-sizing: border-box;
   }
+  .SpecialName::before{
+    font-size: clamp(22px, 11vw, 80px);
+  }
+  .SpecialName.NOX::before{
+    font-size: clamp(20px, 8vw, 60px);
+  }
 }
 .List{
   margin: 0% 1%;
