@@ -88,12 +88,25 @@ h4.SpecialName{
 }
 p.Lists{
   display: flex;
+  flex-wrap: wrap;
+  box-sizing: border-box;
   margin: 1% auto;
   padding: 1% .5%;
   width: 80%;
   justify-content: space-between;
   list-style: none;
   gap: 10px;
+}
+@media (max-width: 900px){
+  p.Lists{
+    width: 95%;
+    flex-direction: column;
+    gap: 4px;
+  }
+  p.Lists .List p.Paragraph{
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
 .List{
   margin: 0% 1%;
@@ -134,9 +147,12 @@ p.Lists{
 .Footer{
   padding: 2% 5%;
   width: 70%;
+  box-sizing: border-box;
   margin: 0 auto;
   margin-top: 15%;
   display: flex;
+  flex-wrap: wrap;
+  gap: 1em;
   justify-content: space-between;
   align-items: center;
 }
